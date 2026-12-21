@@ -1,5 +1,7 @@
 # TapeKit for Swift
 
+[Unstream](https://unstream.app/) developed and maintains this library for [DotTape](https://dottape.dev/). It works independently of the Unstream player.
+
 Read a local [DotTape](https://dottape.dev/) archive, inspect its two sides and extract audio and artwork into a folder your app controls. TapeKit supplies the model and validates the supported archive profiles. Your app handles playback, storage and UI.
 
 ## Install
